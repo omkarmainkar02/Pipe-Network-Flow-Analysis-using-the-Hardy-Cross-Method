@@ -1,0 +1,2 @@
+# Pipe-Network-Flow-Analysis-using-the-Hardy-Cross-Method
+• Programmed an iterative MATLAB solution for flow distribution in a multi-loop pipe network using the Hardy Cross method. • Applied successive loop-flow corrections based on head-loss equations, with convergence and nodal continuity checks. • Benchmarked computed flow rates against dataset results and visualised convergence across iterations.
