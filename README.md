@@ -48,6 +48,11 @@ Both loop head-loss sums are near zero at the solution, and every node balances.
 ![Convergence](images/convergence.png)
 ![Network](images/network.png)
 
+Original Book Iteration tables
+
+<img width="355" height="227" alt="image" src="https://github.com/user-attachments/assets/8e3ced5e-9feb-4ad1-89ac-64bcc0cae3b2" />
+
+
 ## Usage
 
 1. Open `hardy_cross.m` in MATLAB.
@@ -62,7 +67,7 @@ To try another network, edit the input section at the top of the file:
 - `extFlow`: inflow (+) or outflow (-) at each node
 - `loops`: nodes of each loop, listed clockwise
 
-Tested with MATLAB [VERSION]. Local functions in scripts need R2016b or later.
+Tested with MATLAB R2026b. Local functions in scripts need R2016b or later.
 
 ## Limitations
 
